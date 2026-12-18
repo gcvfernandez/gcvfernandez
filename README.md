@@ -8,8 +8,6 @@ Software developer building apps and automation: native iPhone and Mac apps, web
 
 **Kubri**: an iPhone and iPad app that turns a typed scene into a 3D clay blockout you can direct: people walk, sit and use props, and you frame it with four cameras before handing it off to AI video. In development. *Swift, RealityKit*
 
-**[codexodigital.com](https://codexodigital.com)**: website for a software studio, with scroll-driven scenes. *Next.js, TypeScript*
-
 **[Cookie's Cards](https://github.com/gcvfernandez/cookie-cards)**: a collectible-card gift app. Tap an NFC card, open one memory a day, with cartoon fronts drawn by Gemini. *Node, PostgreSQL, Gemini*
 
 ### Open source
@@ -20,6 +18,13 @@ Software developer building apps and automation: native iPhone and Mac apps, web
 | [telegram-expense-bot](https://github.com/gcvfernandez/telegram-expense-bot) | Text a Telegram bot, and the expense lands in Google Sheets under the right month |
 | [logo-formatter-tool](https://github.com/gcvfernandez/logo-formatter-tool) | Auto-crops, resizes and pads logos to brand specs in the browser |
 | [cloud-nlp-sentiment-analysis](https://github.com/gcvfernandez/cloud-nlp-sentiment-analysis) | Scores customer reviews with Google Cloud Natural Language |
+
+### Earlier work
+
+| Project | What it does |
+| --- | --- |
+| [koba_eats](https://github.com/gcvfernandez/koba_eats) | Expo app for deciding where to eat: swipe like or nope on restaurants, with filters and group sessions |
+| [mobile-movie-app](https://github.com/gcvfernandez/mobile-movie-app) | Expo movie browser on the TMDB API: trending, search, saved and movie details (learning project) |
 
 ### Writing
 
