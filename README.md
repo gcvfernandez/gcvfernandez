@@ -26,7 +26,7 @@ An iPhone and iPad app that turns a typed scene into a 3D clay blockout you can 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/gcvfernandez/cookie-cards"><img src="assets/cookie-cards.jpg" alt="Cookie's Cards: open today's pack" width="100%"></a>
+<a href="https://github.com/gcvfernandez/cookie-cards"><img src="assets/cookie-cards.jpg" alt="Cookie's Cards: the printed NFC card next to the app" width="100%"></a>
 <h3><a href="https://github.com/gcvfernandez/cookie-cards">Cookie's Cards</a></h3>
 A collectible-card gift app. Tap an NFC card, open one memory a day, with cartoon fronts drawn by Gemini and the real photo or video on the back.<br><br>
 <sub>Node · Express · PostgreSQL · Gemini · NFC</sub>
