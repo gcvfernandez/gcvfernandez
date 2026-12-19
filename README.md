@@ -1,6 +1,8 @@
-## Hi, I'm G Fernandez
+## Hi, I'm Gian Fernandez
 
 Software developer building apps and automation: native iPhone and Mac apps, web apps, and the small tools that take repetitive work off my plate.
+
+**Portfolio:** [gcvfernandez.github.io](https://gcvfernandez.github.io)
 
 ### Apps I'm building
 
@@ -57,7 +59,7 @@ A local dashboard for your projects folder: what's backed up on GitHub, what isn
 
 ### Writing
 
-I write up automation projects on **[Codexo Tech](https://gcvfernandez.github.io)**, starting with [an n8n workflow that tracks monthly bills and card statements](https://gcvfernandez.github.io/posts/n8n-statement-automation/).
+I write up automation projects on **[my portfolio](https://gcvfernandez.github.io/#writing)**, starting with [an n8n workflow that tracks monthly bills and card statements](https://gcvfernandez.github.io/posts/n8n-statement-automation/).
 
 ### Tools I use
 
